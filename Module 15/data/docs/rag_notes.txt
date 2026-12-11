@@ -1,0 +1,2 @@
+Retrieval-augmented generation retrieves relevant evidence before generation.
+Good chunking keeps each passage semantically self-contained. Reranking can improve the precision of a first-pass vector search.
